@@ -26,7 +26,7 @@ ylim([-1 max(wmtc_ls.speed)+0.1*max(wmtc_ls.speed)])
 title("Low Speed WMTC")
 
 pub_format(hfig1)
-pub_save(hfig1,"Low_speed_WMTC.pdf",'pdf')
+pub_save(hfig1,"../Results/Low_speed_WMTC.pdf",'pdf')
 
 
 %%
@@ -40,7 +40,7 @@ ylabel("Speed in $\mathrm{km/h}$")
 ylim([-1 max(wmtc_ms.speed)+0.1*max(wmtc_ms.speed)])
 title("Medium Speed WMTC")
 pub_format(hfig2)
-pub_save(hfig2,"Medium_speed_WMTC.pdf",'pdf')
+pub_save(hfig2,"../Results/Medium_speed_WMTC.pdf",'pdf')
 
 %%
 hfig3 = pub_figure("Width", 20, "HeightRatio", 0.4);
@@ -53,5 +53,5 @@ ylim([-1 max(wmtc_hs.speed)+0.1*max(wmtc_hs.speed)])
 title("High Speed WMTC")
 
 pub_format(hfig3)
-pub_save(hfig3,"High_speed_WMTC.pdf",'pdf')
+pub_save(hfig3,"../Results/High_speed_WMTC.pdf",'pdf')
 
