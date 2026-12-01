@@ -1,0 +1,1 @@
+% Main script: sets options, runs simulation, saves/plots
